@@ -1,0 +1,32 @@
+{
+  "track": {
+    "source": "running_track",
+    "license": "CC0 (Poly Haven)",
+    "kb": 76
+  },
+  "concrete": {
+    "source": "concrete_floor_02",
+    "license": "CC0 (Poly Haven)",
+    "kb": 172
+  },
+  "roof": {
+    "source": "corrugated_iron_02",
+    "license": "CC0 (Poly Haven)",
+    "kb": 68
+  },
+  "rock": {
+    "source": "aerial_rocks_02",
+    "license": "CC0 (Poly Haven)",
+    "kb": 277
+  },
+  "wear": {
+    "source": "grass_path_2",
+    "license": "CC0 (Poly Haven)",
+    "kb": 273
+  },
+  "grass_detail": {
+    "source": "sparse_grass",
+    "license": "CC0 (Poly Haven)",
+    "kb": 177
+  }
+}
